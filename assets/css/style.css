@@ -1,0 +1,117 @@
+/* Modo oscuro con tonos verdes */
+body
+{
+    background-color: #0a1f0a;
+    color: #d0f0d0;
+    font-family: Arial, sans-serif;
+}
+
+.container
+{
+    background-color: #0f2a0f;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+h1
+{
+    color: #a3d8a3;
+}
+
+
+.row p
+{
+    background-color: #1a3a1a;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #2a5a2a;
+}
+
+
+#nuevaTareaInput
+{
+    background-color: #1a3a1a;
+    border: 1px solid #2a5a2a;
+    color: #d0f0d0;
+}
+
+#nuevaTareaInput::placeholder
+{
+    color: #7a9f7a;
+}
+
+#agregarTareaBtn
+{
+    background-color: #2a5a2a;
+    border: none;
+    color: #d0f0d0;
+}
+
+#agregarTareaBtn:hover
+{
+    background-color: #3a7a3a;
+}
+
+
+.list-group 
+{
+    background-color: transparent;
+}
+
+.task-item 
+{
+    background-color: #1a3a1a;
+    border: 1px solid #2a5a2a;
+    color: #d0f0d0;
+    margin-bottom: 5px;
+    border-radius: 5px;
+}
+
+.task-item span 
+{
+    color: #d0f0d0;
+}
+
+
+.form-check-input 
+{
+    background-color: #1a3a1a;
+    border: 1px solid #2a5a2a;
+}
+
+.form-check-input:checked 
+{
+    background-color: #2a5a2a;
+    border-color: #3a7a3a;
+}
+
+
+.btn-outline-danger 
+{
+    color: #ff8a8a;
+    border-color: #5a2a2a;
+    background-color: #1a3a1a;
+}
+
+.btn-outline-danger:hover 
+{
+    background-color: #5a2a2a;
+    color: white;
+    border-color: #8a4a4a;
+}
+
+
+.completed
+{
+    text-decoration: line-through;
+    color: #6f9f6f !important;
+}
+
+
+@media (max-width: 768px)
+{
+    .container {
+        padding: 10px;
+    }
+}
